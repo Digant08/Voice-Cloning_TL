@@ -17,4 +17,4 @@ Python, NumPy, SciPy, Librosa, Matplotlib, XTTS-v2, Gradio, Google Colab.
 Only my own voice, or the voice of a person who has agreed, is used for cloning.
 
 ## Status
-In progress. See PROGRESS.md.
+In progress.
